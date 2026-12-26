@@ -1,0 +1,15 @@
+{
+  "version": "1.0.11",
+  "notes": {
+    "en": [
+      "New: Settings, General has a \"Check for updates\" button. It only looks when you press it.",
+      "A book from your library opens where you left it, also after closing the app.",
+      "Notes typed just before closing the app are no longer lost."
+    ],
+    "ar": [
+      "جديد: زر «التحقق من التحديثات» في الإعدادات، عام. لا يبحث إلا عند الضغط عليه.",
+      "يُفتح الكتاب من مكتبتك حيث توقفت، حتى بعد إغلاق التطبيق.",
+      "لم تعد تضيع الملاحظات المكتوبة قبل إغلاق التطبيق مباشرة."
+    ]
+  }
+}
