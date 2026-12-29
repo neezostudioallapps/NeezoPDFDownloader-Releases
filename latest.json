@@ -1,15 +1,17 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "notes": {
     "en": [
-      "New: Settings, General has a \"Check for updates\" button. It only looks when you press it.",
-      "A book from your library opens where you left it, also after closing the app.",
-      "Notes typed just before closing the app are no longer lost."
+      "Fixed: a download could stay at \"downloading\" or \"checking\" after an unexpected error.",
+      "Saved SVG images keep no links to outside sites.",
+      "After a metered connection, only the downloads it paused start again.",
+      "Empty check boxes are easier to see."
     ],
     "ar": [
-      "جديد: زر «التحقق من التحديثات» في الإعدادات، عام. لا يبحث إلا عند الضغط عليه.",
-      "يُفتح الكتاب من مكتبتك حيث توقفت، حتى بعد إغلاق التطبيق.",
-      "لم تعد تضيع الملاحظات المكتوبة قبل إغلاق التطبيق مباشرة."
+      "إصلاح: كان التنزيل قد يبقى ظاهرًا كأنه يعمل بعد خطأ غير متوقع.",
+      "صور SVG المحفوظة لا تحتفظ بروابط إلى مواقع خارجية.",
+      "بعد الاتصال المحدود، لا يُستأنف إلا ما أوقفه ذلك الاتصال.",
+      "مربعات الاختيار الفارغة أوضح."
     ]
   }
 }
