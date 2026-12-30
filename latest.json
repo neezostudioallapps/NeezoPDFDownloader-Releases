@@ -1,17 +1,15 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "notes": {
     "en": [
-      "Fixed: a download could stay at \"downloading\" or \"checking\" after an unexpected error.",
-      "Saved SVG images keep no links to outside sites.",
-      "After a metered connection, only the downloads it paused start again.",
-      "Empty check boxes are easier to see."
+      "Fixed: in a long document, opening a side panel or resizing the window no longer moves you away from the line you were reading.",
+      "Fixed: a search result in the reader could end up outside the visible part of the page.",
+      "Updated the libraries the app is built with."
     ],
     "ar": [
-      "إصلاح: كان التنزيل قد يبقى ظاهرًا كأنه يعمل بعد خطأ غير متوقع.",
-      "صور SVG المحفوظة لا تحتفظ بروابط إلى مواقع خارجية.",
-      "بعد الاتصال المحدود، لا يُستأنف إلا ما أوقفه ذلك الاتصال.",
-      "مربعات الاختيار الفارغة أوضح."
+      "إصلاح: في المستندات الطويلة، لم يعد فتح لوحة جانبية أو تغيير حجم النافذة يبعدك عن السطر الذي تقرؤه.",
+      "إصلاح: كانت نتيجة البحث في القارئ قد تقع خارج الجزء الظاهر من الصفحة.",
+      "تحديث المكتبات البرمجية التي بُني بها التطبيق."
     ]
   }
 }
